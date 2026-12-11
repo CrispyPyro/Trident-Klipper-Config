@@ -43,6 +43,12 @@
   "motion": {
     "jog_mode": 1
   },
+  "plugin_self_heal": {
+    "relinked_for": "",
+    "restarted_for_bundled": "1.4.4",
+    "restarted_for_reported": "1.4.2",
+    "restarted_moonraker": "a317cb74-63ed-49b8-b8d6-b9495ffdc02e/3163342@122096615"
+  },
   "print_start_history": {
     "entries": [
       {
